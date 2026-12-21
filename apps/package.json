@@ -126,7 +126,7 @@
     "react-native-web": "~0.21.2",
     "react-native-worklets": "0.5.1",
     "react-resizable-panels": "^4.12.1",
-    "recharts": "3.8.1",
+    "recharts": "3.11.3",
     "rehype-raw": "^7.0.0",
     "remark-gfm": "^4.0.1",
     "shiki": "4.2.0",
